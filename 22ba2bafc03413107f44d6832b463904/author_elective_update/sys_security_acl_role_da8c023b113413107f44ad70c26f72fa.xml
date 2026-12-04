@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 18:02:57</sys_created_on>
+        <sys_id>da8c023b113413107f44ad70c26f72fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_cdltd_loaner_r_0_loaner_request.x_cdltd_loaner_r_0.admin</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">22ba2bafc03413107f44d6832b463904</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">22ba2bafc03413107f44d6832b463904</sys_scope>
+        <sys_security_acl display_value="x_cdltd_loaner_r_0_loaner_request">226deba3c07413107f44d6832b46390c</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_da8c023b113413107f44ad70c26f72fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 18:02:57</sys_updated_on>
+        <sys_user_role display_value="x_cdltd_loaner_r_0.admin" name="x_cdltd_loaner_r_0.admin">6aba2bafc03413107f44d6832b463990</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">22ba2bafc03413107f44d6832b463904</application>
+        <file_path/>
+        <instance_id>5f47ae92c3b8d790ec0f5385e00131f9</instance_id>
+        <instance_name>tri-nov-5838-0015</instance_name>
+        <name>sys_security_acl_role_da8c023b113413107f44ad70c26f72fa</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 18:02:57</sys_created_on><sys_id>da8c023b113413107f44ad70c26f72fa</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_cdltd_loaner_r_0_loaner_request.x_cdltd_loaner_r_0.admin</sys_name><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">22ba2bafc03413107f44d6832b463904</sys_package><sys_policy/><sys_scope display_value="Loaner Request">22ba2bafc03413107f44d6832b463904</sys_scope><sys_security_acl display_value="x_cdltd_loaner_r_0_loaner_request">226deba3c07413107f44d6832b46390c</sys_security_acl><sys_update_name>sys_security_acl_role_da8c023b113413107f44ad70c26f72fa</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 18:02:57</sys_updated_on><sys_user_role display_value="x_cdltd_loaner_r_0.admin" name="x_cdltd_loaner_r_0.admin">6aba2bafc03413107f44d6832b463990</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>541632377</payload_hash>
+        <record_name>x_cdltd_loaner_r_0_loaner_request.x_cdltd_loaner_r_0.admin</record_name>
+        <reverted_from/>
+        <source>aaba2bafc03413107f44d6832b463988</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 18:02:58</sys_created_on>
+        <sys_id>fbcc427b113413107f44ad70c26f720e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a23d12e4870000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 18:02:58</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>7fcc427b89341310485b94fe9966570d</update_guid>
+        <update_guid_history>7fcc427b89341310485b94fe9966570d:541632377</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_cdltd_loaner_r_0_loaner_request.x_cdltd_loaner_r_0.admin">ae6d82bb113413107f44ad70c26f72cd</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 18:05:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>29e04c4c2bcb4658881fb5c2a720e2a4</sys_id>
+        <sys_metadata>da8c023b113413107f44ad70c26f72fa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_cdltd_loaner_r_0_loaner_request.x_cdltd_loaner_r_0.admin</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">22ba2bafc03413107f44d6832b463904</sys_package>
+        <sys_parent display_value="x_cdltd_loaner_r_0_loaner_request">226deba3c07413107f44d6832b46390c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">22ba2bafc03413107f44d6832b463904</sys_scope>
+        <sys_scope_delete display_value="">3fb4bbea630448e0a361f10a43cb0100</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_da8c023b113413107f44ad70c26f72fa</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_da8c023b113413107f44ad70c26f72fa">fbcc427b113413107f44ad70c26f720e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 18:05:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
